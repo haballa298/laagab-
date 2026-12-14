@@ -20,7 +20,7 @@ const path = require('path');
 const crypto = require('crypto');
 const readline = require('readline');
 const os = require('os');
-const VERSION = '2.3.0', STARTED = Date.now();
+const VERSION = '2.4.0', STARTED = Date.now();
 
 const ROOT = __dirname;
 const DATA = path.join(ROOT, 'data');
